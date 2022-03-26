@@ -8,3 +8,17 @@
 - [ ] login and signup rest api
 - [ ] swagger documentation
 - [ ] deployment on aws
+
+## API Endpoints 
+1. Create a post
+   - method : POST
+   - url : http://localhost:8000/api/posts/
+   - request json : `{
+    "title": "spring rest api fourth post",
+    "description": "my fourth post",
+    "content": "testing rest api endpoint" 
+}`
+1. Get all posts
+   - method : GET
+   - url : http://localhost:8000/api/posts/
+   - response json : `[{"id":1,"title":"spring rest api","description":"my first post","content":"testing rest api endpoint"},{"id":2,"title":"spring rest api second post","description":"my second post","content":"testing rest api endpoint"},{"id":3,"title":"spring rest api thirs post","description":"my third post","content":"testing rest api endpoint"},{"id":4,"title":"spring rest api fourth post","description":"my fourth post","content":"testing rest api endpoint"}]`
