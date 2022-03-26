@@ -7,6 +7,7 @@
 - [ ] securing rest api
 - [ ] login and signup rest api
 - [ ] swagger documentation
+- [ ] writing test cases 
 - [ ] deployment on aws
 
 ## API Endpoints 
