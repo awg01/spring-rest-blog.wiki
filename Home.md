@@ -7,8 +7,8 @@
 - [ ] securing rest api
 - [ ] login and signup rest api
 - [ ] swagger documentation
-- [ ] writing test cases 
-- [ ] deployment on aws
+- [ ] writing test cases -in progress
+- [x] deployment on aws
 
 ## API Endpoints 
 1. Create a post
